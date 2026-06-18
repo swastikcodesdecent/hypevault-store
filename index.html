@@ -1276,6 +1276,14 @@ footer strong { color: var(--gold-light); font-weight: 600; }
   main { padding: 48px 24px 80px; }
 }
 </style>
+
+<!-- Vercel Web Analytics -->
+<script>
+  window.va = window.va || function () { 
+    (window.vaq = window.vaq || []).push(arguments); 
+  };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
@@ -1594,7 +1602,7 @@ function showToast(msg) {
 
 /* ──────────────────────────────────────
    RENDER PRODUCTS
-──────────────────────────────────────── */
+──────────────────��───────────────────── */
 function renderProducts() {
   const grid = document.getElementById('productGrid');
   const filtered = activeFilter === 'All'
